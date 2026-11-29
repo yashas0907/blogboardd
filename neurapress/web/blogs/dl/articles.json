@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/physicsinformed-neural-networks-pinns-for-scientific-modeling.md",
+    "category": "dl",
+    "topic": "Physics‑Informed Neural Networks (PINNs) for Scientific Modeling",
+    "subtopics": "Fundamentals of physics‑informed learning and differential equation embedding, Training techniques and loss formulations for PINNs, Real‑world applications in fluid dynamics, material science, and climate modeling, Hybrid solvers: integrating PINNs with traditional numerical methods and future research directions",
+    "title": "Physics‑Informed Neural Networks (PINNs) for Scientific Modeling",
+    "description": "A blog post about Physics‑Informed Neural Networks (PINNs) for Scientific Modeling",
+    "date": "2026-11-30",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/physicsinformed-neural-networks-pinns-for-scientific-modeling.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/diffusion-models-for-3d-content-creation-and-simulation.md",
     "category": "dl",
     "topic": "Diffusion Models for 3D Content Creation and Simulation",
