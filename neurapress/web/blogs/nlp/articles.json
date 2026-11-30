@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/multimodal-llms-vision-audio-text.md",
+    "category": "nlp",
+    "topic": "Multimodal Large Language Models: Integrating Vision, Audio, and Text",
+    "subtopics": "Cross‑modal representation learning, Prompt engineering for multimodal inputs, Efficient training strategies for multimodal LLMs, Evaluation benchmarks for multimodal understanding",
+    "title": "Multimodal LLMs: Vision, Audio & Text Integration Guide",
+    "description": "Learn how to build multimodal large language models that fuse vision, audio, and text with cross‑modal learning, prompting, efficient training, and evaluation.",
+    "date": "2026-11-30",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/nlp/multimodal-llms-vision-audio-text.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/energy-efficiency-green-ai-and-sustainable-deployment-of-large-langu.md",
     "category": "nlp",
     "topic": "Energy Efficiency, Green AI, and Sustainable Deployment of Large Language Models",
