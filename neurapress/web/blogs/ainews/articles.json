@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ainews/weekly-ai-roundup-gpt6-2-deepmind-rsi-anthropic-ipo.md",
+    "category": "ainews",
+    "topic": "Latest AI News",
+    "subtopics": "",
+    "title": "Weekly AI Roundup: GPT‑6.2, DeepMind RSI & Anthropic IPO",
+    "description": "Key AI news this week: OpenAI launches GPT‑6.2, DeepMind unveils RSI‑driven Gemini 4 Neon, and Anthropic’s volatile IPO. Implications for 2027.",
+    "date": "2026-12-01",
+    "tags": [
+      "ainews"
+    ],
+    "readTime": "4 min",
+    "file": "blogs/ainews/weekly-ai-roundup-gpt6-2-deepmind-rsi-anthropic-ipo.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ainews/ai-weekly-roundup-nov-15-22-2026.md",
     "category": "ainews",
     "topic": "Latest AI News",
