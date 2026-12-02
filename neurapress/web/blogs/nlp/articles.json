@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/llm-alignment-safety-hallucination-mitigation.md",
+    "category": "nlp",
+    "topic": "LLM Alignment, Safety, and Hallucination Mitigation",
+    "subtopics": "Hallucination detection and reduction techniques, Bias auditing and mitigation strategies, Reinforcement Learning from Human Feedback (RLHF) for alignment, Evaluation frameworks for LLM safety and trustworthiness",
+    "title": "LLM Alignment & Safety: Practical Guide to Reduce Hallucinations",
+    "description": "Step‑by‑step tutorial on detecting hallucinations, auditing bias, applying RLHF, and evaluating safety for LLMs.",
+    "date": "2026-12-02",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/nlp/llm-alignment-safety-hallucination-mitigation.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/multimodal-llms-vision-audio-text.md",
     "category": "nlp",
     "topic": "Multimodal Large Language Models: Integrating Vision, Audio, and Text",
