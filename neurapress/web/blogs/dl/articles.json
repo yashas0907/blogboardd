@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/multimodal-foundation-models-scientific-discovery.md",
+    "category": "dl",
+    "topic": "Foundation Models for Multimodal Scientific Discovery",
+    "subtopics": "Overview of foundation models and scaling laws, Multimodal pretraining on scientific data (text, images, graphs, simulations), Prompting and fine‑tuning for domain‑specific tasks, Challenges: data curation, interpretability, and ethical considerations",
+    "title": "Multimodal Foundation Models: Transforming Scientific Discovery",
+    "description": "Explore how large multimodal foundation models are reshaping research across science, from scaling laws to data pipelines and ethical challenges.",
+    "date": "2026-12-03",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "9 min",
+    "file": "blogs/dl/multimodal-foundation-models-scientific-discovery.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/physicsinformed-neural-networks-pinns-for-scientific-modeling.md",
     "category": "dl",
     "topic": "Physics‑Informed Neural Networks (PINNs) for Scientific Modeling",
