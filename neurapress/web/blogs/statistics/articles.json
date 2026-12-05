@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-mitigation-fo.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Fairness, Bias Detection, and Mitigation for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for detecting disparate impact and group‑wise performance gaps, Causal‑inference‑based attribution of bias sources in token‑level and sequence‑level predictions, Bayesian hierarchical modeling of fairness metrics across heterogeneous user groups with posterior uncertainty quantification, Formal risk‑benefit analysis of fairness constraints versus utility, computational overhead, and privacy leakage",
+    "title": "Statistical Foundations of Fairness, Bias Detection, and Mitigation fo",
+    "description": "A blog post about Statistical Foundations of Fairness, Bias Detection, and Mitigation fo",
+    "date": "2026-12-05",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-mitigation-fo.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Robustness and Adversarial Defense for Foundation Models",
