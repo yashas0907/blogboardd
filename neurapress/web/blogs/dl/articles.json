@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/transformerbased-surrogate-modeling-for-highperformance-scientific-s.md",
+    "category": "dl",
+    "topic": "Transformer‑Based Surrogate Modeling for High‑Performance Scientific Simulations",
+    "subtopics": "Foundations of surrogate modeling and transformer architectures, Training strategies on high‑dimensional simulation datasets, Integration with HPC pipelines for real‑time inference, Uncertainty quantification, interpretability, and future research directions",
+    "title": "Transformer‑Based Surrogate Modeling for High‑Performance Scientific S",
+    "description": "A blog post about Transformer‑Based Surrogate Modeling for High‑Performance Scientific S",
+    "date": "2026-12-07",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/dl/transformerbased-surrogate-modeling-for-highperformance-scientific-s.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/multimodal-foundation-models-scientific-discovery.md",
     "category": "dl",
     "topic": "Foundation Models for Multimodal Scientific Discovery",
