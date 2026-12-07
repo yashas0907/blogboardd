@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/retrievalaugmented-generation-rag-and-knowledgeenhanced-llms-buil.md",
+    "category": "nlp",
+    "topic": "Retrieval‑Augmented Generation (RAG) and Knowledge‑Enhanced LLMs: Building Accurate, Up‑to‑Date NLP Systems",
+    "subtopics": "Hybrid retrieval‑generation architectures, Dynamic knowledge base construction and indexing, Prompt design for context‑aware retrieval, Evaluation metrics for factuality and latency",
+    "title": "Retrieval‑Augmented Generation (RAG) and Knowledge‑Enhanced LLMs: Buil",
+    "description": "A blog post about Retrieval‑Augmented Generation (RAG) and Knowledge‑Enhanced LLMs: Buil",
+    "date": "2026-12-07",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "5 min",
+    "file": "blogs/nlp/retrievalaugmented-generation-rag-and-knowledgeenhanced-llms-buil.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/llm-alignment-safety-hallucination-mitigation.md",
     "category": "nlp",
     "topic": "LLM Alignment, Safety, and Hallucination Mitigation",
