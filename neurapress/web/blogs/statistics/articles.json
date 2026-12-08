@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-privacy-and-confidentiality-for-foundation-.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Privacy and Confidentiality for Foundation Models",
+    "subtopics": "Differential‑privacy mechanisms and finite‑sample guarantees for large‑scale language models, Hypothesis‑testing frameworks for detecting membership‑inference and attribute‑inference attacks, Bayesian posterior and bootstrap methods for quantifying privacy‑risk uncertainty, Formal risk‑benefit analysis of privacy budgets versus model utility, computational overhead, and downstream task performance",
+    "title": "Statistical Foundations of Privacy and Confidentiality for Foundation ",
+    "description": "A blog post about Statistical Foundations of Privacy and Confidentiality for Foundation ",
+    "date": "2026-12-09",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-privacy-and-confidentiality-for-foundation-.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-mitigation-fo.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Fairness, Bias Detection, and Mitigation for Foundation Models",
