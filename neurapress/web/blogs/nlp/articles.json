@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/neuro-symbolic-language-models-logic-llms.md",
+    "category": "nlp",
+    "topic": "Neuro‑Symbolic Language Models: Combining Symbolic Reasoning with LLMs",
+    "subtopics": "Symbolic knowledge integration techniques, Differentiable reasoning modules and architectures, Applications in logical inference, mathematics, and commonsense reasoning, Evaluation benchmarks and metrics for neuro‑symbolic NLP systems",
+    "title": "Neuro‑Symbolic Language Models: Merging Logic with LLMs",
+    "description": "Explore how neuro‑symbolic models blend symbolic reasoning with large language models, covering techniques, architectures, applications, and evaluation.",
+    "date": "2026-12-11",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/nlp/neuro-symbolic-language-models-logic-llms.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/retrievalaugmented-generation-rag-and-knowledgeenhanced-llms-buil.md",
     "category": "nlp",
     "topic": "Retrieval‑Augmented Generation (RAG) and Knowledge‑Enhanced LLMs: Building Accurate, Up‑to‑Date NLP Systems",
