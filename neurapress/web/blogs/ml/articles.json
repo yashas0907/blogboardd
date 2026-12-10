@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-sustainable-energy-multimodal-modeling-for-smar.md",
+    "category": "ml",
+    "topic": "Foundation Models for Sustainable Energy: Multimodal Modeling for Smart Grid Optimization",
+    "subtopics": "Self‑supervised pretraining on heterogeneous energy data (smart‑meter readings, weather forecasts, satellite imagery of solar/wind farms, grid sensor streams), Multimodal fusion of spatio‑temporal grid graphs, textual maintenance logs, and IoT telemetry into unified energy embeddings, Fine‑tuning strategies for demand forecasting, renewable generation prediction, outage detection, and grid‑stability control, Benchmarks, evaluation metrics, and deployment considerations for edge‑enabled grid controllers and privacy‑preserving federated learning across utilities",
+    "title": "Foundation Models for Sustainable Energy: Multimodal Modeling for Smar",
+    "description": "A blog post about Foundation Models for Sustainable Energy: Multimodal Modeling for Smar",
+    "date": "2026-12-10",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/ml/foundation-models-for-sustainable-energy-multimodal-modeling-for-smar.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
     "category": "ml",
     "topic": "Foundation Models for Climate Resilience: Multimodal Modeling for Disaster Prediction and Response",
