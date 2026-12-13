@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/neural-operators-and-fourier-neural-operators-revolutionizing-pde-sol.md",
+    "category": "dl",
+    "topic": "Neural Operators and Fourier Neural Operators: Revolutionizing PDE Solving in Scientific Computing",
+    "subtopics": "Mathematical foundations of neural operators, Architecture and training of Fourier Neural Operators, Benchmarking against traditional solvers on multi‑physics problems, Extensions: adaptive resolution, uncertainty quantification, and integration with HPC workflows",
+    "title": "Neural Operators and Fourier Neural Operators: Revolutionizing PDE Sol",
+    "description": "A blog post about Neural Operators and Fourier Neural Operators: Revolutionizing PDE Sol",
+    "date": "2026-12-14",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/dl/neural-operators-and-fourier-neural-operators-revolutionizing-pde-sol.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/transformerbased-surrogate-modeling-for-highperformance-scientific-s.md",
     "category": "dl",
     "topic": "Transformer‑Based Surrogate Modeling for High‑Performance Scientific Simulations",
