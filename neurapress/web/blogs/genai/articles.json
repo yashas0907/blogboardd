@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/genai/generative-ai-climate-resilient-urban-planning.md",
+    "category": "genai",
+    "topic": "Generative AI for Climate‑Resilient Urban Planning & Smart Cities",
+    "subtopics": "AI‑generated adaptive building and infrastructure designs for extreme weather, Synthetic flood and heat‑wave scenario modeling using city‑scale digital twins, Real‑time urban climate monitoring and control via IoT sensor networks, Generative optimization of green infrastructure networks (parks, permeable surfaces, stormwater systems) to enhance climate resilience",
+    "title": "Generative AI Powers Climate‑Resilient Urban Planning & Smart Cities",
+    "description": "Explore how generative AI transforms climate‑resilient urban planning—from adaptive building designs and synthetic flood modeling to real‑time IoT control and green‑infrastructure optimization.",
+    "date": "2026-12-13",
+    "tags": [
+      "genai"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/genai/generative-ai-climate-resilient-urban-planning.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/genai/generative-ai-for-sustainable-energy-systems--grid-optimization.md",
     "category": "genai",
     "topic": "Generative AI for Sustainable Energy Systems & Grid Optimization",
