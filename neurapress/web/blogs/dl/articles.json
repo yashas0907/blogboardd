@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/deep-symbolic-regression-for-discovering-governing-equations-from-data.md",
+    "category": "dl",
+    "topic": "Deep Symbolic Regression for Discovering Governing Equations from Data",
+    "subtopics": "Hybrid symbolic‑deep learning frameworks (e.g., AI‑Feynman, Deep Symbolic Networks), Training pipelines on noisy scientific datasets, Integration with physics‑based solvers for validation and refinement, Uncertainty quantification, interpretability, and scalability to high‑dimensional systems",
+    "title": "Deep Symbolic Regression for Discovering Governing Equations from Data",
+    "description": "A blog post about Deep Symbolic Regression for Discovering Governing Equations from Data",
+    "date": "2026-12-15",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/deep-symbolic-regression-for-discovering-governing-equations-from-data.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/neural-operators-and-fourier-neural-operators-revolutionizing-pde-sol.md",
     "category": "dl",
     "topic": "Neural Operators and Fourier Neural Operators: Revolutionizing PDE Solving in Scientific Computing",
