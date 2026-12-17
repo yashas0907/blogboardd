@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-robustness-and-outofdistribution-detectio.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Robustness and Out‑of‑Distribution Detection for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for detecting distribution shift and adversarial perturbations, Bayesian non‑parametric and mixture‑model approaches for robust uncertainty quantification under OOD conditions, Conformal prediction and distribution‑free confidence sets for reliable inference on shifted data, Formal risk‑benefit analysis of robustness constraints versus downstream utility, computational overhead, and safety‑critical deployment",
+    "title": "Statistical Foundations of Robustness and Out‑of‑Distribution Detectio",
+    "description": "A blog post about Statistical Foundations of Robustness and Out‑of‑Distribution Detectio",
+    "date": "2026-12-17",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-robustness-and-outofdistribution-detectio.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-calibration-and-uncertainty-quantification-.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Calibration and Uncertainty Quantification for Foundation Models",
