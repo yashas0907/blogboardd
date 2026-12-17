@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/continual-learning-and-adaptation-in-large-language-models.md",
+    "category": "nlp",
+    "topic": "Continual Learning and Adaptation in Large Language Models",
+    "subtopics": "Incremental fine‑tuning and catastrophic forgetting mitigation, Memory‑augmented architectures for lifelong knowledge retention, Benchmarking lifelong learning performance in NLP, Deployment strategies for on‑the‑fly model updates",
+    "title": "Continual Learning and Adaptation in Large Language Models",
+    "description": "A blog post about Continual Learning and Adaptation in Large Language Models",
+    "date": "2026-12-18",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "9 min",
+    "file": "blogs/nlp/continual-learning-and-adaptation-in-large-language-models.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/neuro-symbolic-language-models-logic-llms.md",
     "category": "nlp",
     "topic": "Neuro‑Symbolic Language Models: Combining Symbolic Reasoning with LLMs",
