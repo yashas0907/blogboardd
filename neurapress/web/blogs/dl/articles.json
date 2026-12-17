@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/diffusion-models-for-solving-inverse-problems-and-datadriven-scientif.md",
+    "category": "dl",
+    "topic": "Diffusion Models for Solving Inverse Problems and Data‑Driven Scientific Simulations",
+    "subtopics": "Score‑based generative modeling for PDE inverse problems, Conditioning diffusion processes on physical constraints and conservation laws, Hybrid diffusion‑physics solvers with iterative refinement, Uncertainty quantification and efficient sampling for high‑dimensional scientific data",
+    "title": "Diffusion Models for Solving Inverse Problems and Data‑Driven Scientif",
+    "description": "A blog post about Diffusion Models for Solving Inverse Problems and Data‑Driven Scientif",
+    "date": "2026-12-17",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/diffusion-models-for-solving-inverse-problems-and-datadriven-scientif.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/deep-symbolic-regression-for-discovering-governing-equations-from-data.md",
     "category": "dl",
     "topic": "Deep Symbolic Regression for Discovering Governing Equations from Data",
