@@ -14,6 +14,14 @@
   <category>nlp</category>
 </item>
 <item>
+  <title>AI Weekly Round‑Up: CPU‑First Cloud Deal, GPT‑6.3 Astra, Crypto Risks</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/ainews-ai-weekly-roundup-cpu-cloud-deal-gpt6-astra-crypto-risks.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/ainews-ai-weekly-roundup-cpu-cloud-deal-gpt6-astra-crypto-risks.html</guid>
+  <pubDate>2026-12-18</pubDate>
+  <description>AI roundup covers Cloudflare’s $8.6B CPU compute deal, OpenAI’s multimodal GPT‑6.3 Astra with 24‑hour persistence, and AI‑driven crypto security alerts.</description>
+  <category>ainews</category>
+</item>
+<item>
   <title>Diffusion Models for Solving Inverse Problems and Data‑Driven Scientif</title>
   <link>https://yashas0907.github.io/blogboardd/articles/dl-diffusion-models-for-solving-inverse-problems-and-datadriven-scientif.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/dl-diffusion-models-for-solving-inverse-problems-and-datadriven-scientif.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-11-13</pubDate>
   <description>Explore how generative AI models transform grid topology, forecasting, extreme‑event simulation, and real‑time control for a resilient, renewable‑rich system.</description>
   <category>genai</category>
-</item>
-<item>
-  <title>Energy-Efficient Deep Learning and Green AI</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/dl-energy-efficient-deep-learning-and-green-ai.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/dl-energy-efficient-deep-learning-and-green-ai.html</guid>
-  <pubDate>2026-11-12</pubDate>
-  <description>A blog post about Energy-Efficient Deep Learning and Green AI</description>
-  <category>dl</category>
 </item>
 </channel>
 </rss>

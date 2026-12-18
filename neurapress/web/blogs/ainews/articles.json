@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ainews/ai-weekly-roundup-cpu-cloud-deal-gpt6-astra-crypto-risks.md",
+    "category": "ainews",
+    "topic": "Latest AI News",
+    "subtopics": "",
+    "title": "AI Weekly Round‑Up: CPU‑First Cloud Deal, GPT‑6.3 Astra, Crypto Risks",
+    "description": "AI roundup covers Cloudflare’s $8.6B CPU compute deal, OpenAI’s multimodal GPT‑6.3 Astra with 24‑hour persistence, and AI‑driven crypto security alerts.",
+    "date": "2026-12-18",
+    "tags": [
+      "ainews"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/ainews/ai-weekly-roundup-cpu-cloud-deal-gpt6-astra-crypto-risks.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ainews/weekly-ai-pulse-gemini-4-live-openai-revenue-miss-anthropic-ipo.md",
     "category": "ainews",
     "topic": "Latest AI News",
