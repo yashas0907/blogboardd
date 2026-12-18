@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-precision-agriculture-multimodal-modeling-for-s.md",
+    "category": "ml",
+    "topic": "Foundation Models for Precision Agriculture: Multimodal Modeling for Sustainable Farming",
+    "subtopics": "Self‑supervised pretraining on heterogeneous agricultural data (satellite/drone imagery, soil sensors, weather forecasts, IoT telemetry), Multimodal fusion of spatio‑temporal field maps, textual agronomy logs, and sensor streams into unified crop embeddings, Fine‑tuning strategies for yield forecasting, disease & pest detection, irrigation & fertilizer optimization, Benchmarks, evaluation metrics, and edge‑enabled, privacy‑preserving federated learning across farms",
+    "title": "Foundation Models for Precision Agriculture: Multimodal Modeling for S",
+    "description": "A blog post about Foundation Models for Precision Agriculture: Multimodal Modeling for S",
+    "date": "2026-12-19",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "9 min",
+    "file": "blogs/ml/foundation-models-for-precision-agriculture-multimodal-modeling-for-s.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-sustainable-energy-multimodal-modeling-for-smar.md",
     "category": "ml",
     "topic": "Foundation Models for Sustainable Energy: Multimodal Modeling for Smart Grid Optimization",
