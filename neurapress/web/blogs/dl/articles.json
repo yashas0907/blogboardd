@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/physicsinformed-transformers-for-solving-highdimensional-pdes-and-sc.md",
+    "category": "dl",
+    "topic": "Physics‑Informed Transformers for Solving High‑Dimensional PDEs and Scientific Modeling",
+    "subtopics": "Transformer architectures adapted for spatio‑temporal PDE data, Embedding physical laws and conservation constraints via attention‑based loss terms, Scalability and performance comparison with PINNs and neural operators on high‑dimensional problems, Real‑world applications: fluid dynamics, climate modeling, and quantum many‑body systems",
+    "title": "Physics‑Informed Transformers for Solving High‑Dimensional PDEs and Sc",
+    "description": "A blog post about Physics‑Informed Transformers for Solving High‑Dimensional PDEs and Sc",
+    "date": "2026-12-19",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/physicsinformed-transformers-for-solving-highdimensional-pdes-and-sc.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/diffusion-models-for-solving-inverse-problems-and-datadriven-scientif.md",
     "category": "dl",
     "topic": "Diffusion Models for Solving Inverse Problems and Data‑Driven Scientific Simulations",
