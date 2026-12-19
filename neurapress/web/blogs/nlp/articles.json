@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/parameter-efficient-fine-tuning-and-adaptation-of-large-language-model.md",
+    "category": "nlp",
+    "topic": "Parameter-Efficient Fine-Tuning and Adaptation of Large Language Models",
+    "subtopics": "LoRA, adapters, and prefix‑tuning techniques, Comparison of efficiency, performance, and resource trade‑offs, Practical deployment pipelines for rapid domain adaptation, Case studies: industry applications and open‑source toolkits",
+    "title": "Parameter-Efficient Fine-Tuning and Adaptation of Large Language Model",
+    "description": "A blog post about Parameter-Efficient Fine-Tuning and Adaptation of Large Language Model",
+    "date": "2026-12-19",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/nlp/parameter-efficient-fine-tuning-and-adaptation-of-large-language-model.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/continual-learning-and-adaptation-in-large-language-models.md",
     "category": "nlp",
     "topic": "Continual Learning and Adaptation in Large Language Models",

@@ -22,6 +22,14 @@
   <category>dl</category>
 </item>
 <item>
+  <title>Parameter-Efficient Fine-Tuning and Adaptation of Large Language Model</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/nlp-parameter-efficient-fine-tuning-and-adaptation-of-large-language-model.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-parameter-efficient-fine-tuning-and-adaptation-of-large-language-model.html</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>A blog post about Parameter-Efficient Fine-Tuning and Adaptation of Large Language Model</description>
+  <category>nlp</category>
+</item>
+<item>
   <title>Continual Learning and Adaptation in Large Language Models</title>
   <link>https://yashas0907.github.io/blogboardd/articles/nlp-continual-learning-and-adaptation-in-large-language-models.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/nlp-continual-learning-and-adaptation-in-large-language-models.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-11-14</pubDate>
   <description>A blog post about Foundation Models for Materials Science: Accelerating Materials Discov</description>
   <category>ml</category>
-</item>
-<item>
-  <title>Statistical Foundations of Fairness, Bias Mitigation, and Ethical AI f</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-fairness-bias-mitigation-and-ethical-ai-f.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-fairness-bias-mitigation-and-ethical-ai-f.html</guid>
-  <pubDate>2026-11-14</pubDate>
-  <description>A blog post about Statistical Foundations of Fairness, Bias Mitigation, and Ethical AI f</description>
-  <category>statistics</category>
 </item>
 </channel>
 </rss>
