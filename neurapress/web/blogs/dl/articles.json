@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/foundation-models-for-multiphysics-simulation-and-transfer-learning.md",
+    "category": "dl",
+    "topic": "Foundation Models for Multi‑Physics Simulation and Transfer Learning",
+    "subtopics": "Pretraining on heterogeneous scientific datasets across domains, Cross‑modal adapters for coupling fluid, structural, and electromagnetic solvers, Fine‑tuning strategies for task‑specific multi‑physics PDEs, Benchmarking zero‑shot and few‑shot performance on legacy simulation codes",
+    "title": "Foundation Models for Multi‑Physics Simulation and Transfer Learning",
+    "description": "A blog post about Foundation Models for Multi‑Physics Simulation and Transfer Learning",
+    "date": "2026-12-21",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/foundation-models-for-multiphysics-simulation-and-transfer-learning.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/physicsinformed-transformers-for-solving-highdimensional-pdes-and-sc.md",
     "category": "dl",
     "topic": "Physics‑Informed Transformers for Solving High‑Dimensional PDEs and Scientific Modeling",
