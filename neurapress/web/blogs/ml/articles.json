@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-healthcare-multimodal-modeling-for-personalized.md",
+    "category": "ml",
+    "topic": "Foundation Models for Healthcare: Multimodal Modeling for Personalized Medicine",
+    "subtopics": "Self‑supervised pretraining on heterogeneous health data (EHRs, medical imaging, genomics, wearable sensors), Multimodal fusion of patient trajectories, clinical notes, and multi‑omics into unified patient embeddings, Fine‑tuning strategies for disease diagnosis, treatment recommendation, and drug response prediction, Benchmarks, evaluation metrics, and privacy‑preserving federated learning across hospitals and edge health devices",
+    "title": "Foundation Models for Healthcare: Multimodal Modeling for Personalized",
+    "description": "A blog post about Foundation Models for Healthcare: Multimodal Modeling for Personalized",
+    "date": "2026-12-20",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/ml/foundation-models-for-healthcare-multimodal-modeling-for-personalized.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-precision-agriculture-multimodal-modeling-for-s.md",
     "category": "ml",
     "topic": "Foundation Models for Precision Agriculture: Multimodal Modeling for Sustainable Farming",
