@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/genai/generative-ai-for-climateresilient-water-management--sustainable-hyd.md",
+    "category": "genai",
+    "topic": "Generative AI for Climate‑Resilient Water Management & Sustainable Hydrology",
+    "subtopics": "AI‑generated design of adaptive flood‑control and storm‑water infrastructure, Synthetic river‑basin digital twins for multi‑scenario climate impact modeling, Generative optimization of rainwater harvesting, green‑infrastructure, and water‑reuse networks, Real‑time water‑quality monitoring and dynamic control via IoT sensor networks",
+    "title": "Generative AI for Climate‑Resilient Water Management & Sustainable Hyd",
+    "description": "A blog post about Generative AI for Climate‑Resilient Water Management & Sustainable Hyd",
+    "date": "2026-12-20",
+    "tags": [
+      "genai"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/genai/generative-ai-for-climateresilient-water-management--sustainable-hyd.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/genai/generative-ai-climate-resilient-urban-planning.md",
     "category": "genai",
     "topic": "Generative AI for Climate‑Resilient Urban Planning & Smart Cities",
