@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/cv/foundation-models-for-satellite-and-remote-sensing-vision-scaling-vis.md",
+    "category": "cv",
+    "topic": "Foundation Models for Satellite and Remote Sensing Vision: Scaling Vision Transformers for Earth Observation",
+    "subtopics": "Large‑scale pretraining on multimodal remote sensing datasets (optical, SAR, multispectral, hyperspectral), Promptable geospatial queries using natural language and GIS descriptors, Efficient fine‑tuning for downstream tasks such as land‑cover classification, change detection, disaster response, and climate monitoring, Real‑time edge inference for on‑board satellite processing and UAV platforms",
+    "title": "Foundation Models for Satellite and Remote Sensing Vision: Scaling Vis",
+    "description": "A blog post about Foundation Models for Satellite and Remote Sensing Vision: Scaling Vis",
+    "date": "2026-12-21",
+    "tags": [
+      "cv"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/cv/foundation-models-for-satellite-and-remote-sensing-vision-scaling-vis.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/cv/foundation-models-for-healthcare-imaging-scaling-vision-transformers-.md",
     "category": "cv",
     "topic": "Foundation Models for Healthcare Imaging: Scaling Vision Transformers for Medical Diagnostics",
