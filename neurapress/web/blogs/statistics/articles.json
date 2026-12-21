@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-equity-in-fou.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Fairness, Bias Detection, and Equity in Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for demographic parity and equalized odds violations, Bayesian hierarchical models for quantifying uncertainty in fairness metrics across subpopulations, Causal inference and counterfactual analysis for attributing bias sources, Formal risk‑benefit analysis of fairness constraints versus model utility and computational overhead",
+    "title": "Statistical Foundations of Fairness, Bias Detection, and Equity in Fou",
+    "description": "A blog post about Statistical Foundations of Fairness, Bias Detection, and Equity in Fou",
+    "date": "2026-12-21",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-equity-in-fou.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-robustness-and-outofdistribution-detectio.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Robustness and Out‑of‑Distribution Detection for Foundation Models",
