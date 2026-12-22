@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-interpretability-and-explainability-for-fou.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Interpretability and Explainability for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for stability and significance of feature‑importance explanations, Bayesian hierarchical and additive models for uncertainty‑aware post‑hoc explanations, Efficient estimation of Shapley values and other attribution scores with principled confidence intervals, Formal risk‑benefit analysis of interpretability constraints versus model performance, computational overhead, and deployment safety",
+    "title": "Statistical Foundations of Interpretability and Explainability for Fou",
+    "description": "A blog post about Statistical Foundations of Interpretability and Explainability for Fou",
+    "date": "2026-12-23",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-interpretability-and-explainability-for-fou.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-equity-in-fou.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Fairness, Bias Detection, and Equity in Foundation Models",
@@ -177,21 +192,6 @@
     ],
     "readTime": "7 min",
     "file": "blogs/statistics/statistical-foundations-of-data-valuation-influence-and-trainingset.md",
-    "coverImage": ""
-  },
-  {
-    "id": "blogs/statistics/statistical-foundations-of-interpretability-and-explainability-for-fou.md",
-    "category": "statistics",
-    "topic": "Statistical Foundations of Interpretability and Explainability for Foundation Models",
-    "subtopics": "Statistically sound feature attribution and hypothesis testing, Confidence‑interval based counterfactual explanations, Multi‑view consistency and uncertainty quantification for explanations, Trade‑offs between explanation fidelity, robustness, and privacy with formal risk bounds",
-    "title": "Statistical Foundations of Interpretability and Explainability for Fou",
-    "description": "A blog post about Statistical Foundations of Interpretability and Explainability for Fou",
-    "date": "2026-11-04",
-    "tags": [
-      "statistics"
-    ],
-    "readTime": "7 min",
-    "file": "blogs/statistics/statistical-foundations-of-interpretability-and-explainability-for-fou.md",
     "coverImage": ""
   },
   {
