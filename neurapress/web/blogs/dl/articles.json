@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/neural-operators-with-adaptive-mesh-refinement-for-efficient-multisca.md",
+    "category": "dl",
+    "topic": "Neural Operators with Adaptive Mesh Refinement for Efficient Multi‑Scale PDE Solvers",
+    "subtopics": "Mesh‑aware operator architectures, Hierarchical training across spatial scales, Error‑controlled adaptive refinement loops, Benchmarking on multi‑scale fluid‑structure interaction problems",
+    "title": "Neural Operators with Adaptive Mesh Refinement for Efficient Multi‑Sca",
+    "description": "A blog post about Neural Operators with Adaptive Mesh Refinement for Efficient Multi‑Sca",
+    "date": "2026-12-22",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/dl/neural-operators-with-adaptive-mesh-refinement-for-efficient-multisca.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/foundation-models-for-multiphysics-simulation-and-transfer-learning.md",
     "category": "dl",
     "topic": "Foundation Models for Multi‑Physics Simulation and Transfer Learning",
