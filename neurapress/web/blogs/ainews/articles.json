@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ainews/ai-weekly-roundup-lawsuit-skydive-gemini-titanium.md",
+    "category": "ainews",
+    "topic": "Latest AI News",
+    "subtopics": "",
+    "title": "AI Week in Review: Lawsuits, OpenAI Skydive & Google Gemini Titanium",
+    "description": "This week’s AI roundup covers a multi‑state lawsuit targeting frontier models, OpenAI’s new Skydive desktop agent, and Google’s Gemini Titanium security model.",
+    "date": "2026-12-24",
+    "tags": [
+      "ainews"
+    ],
+    "readTime": "5 min",
+    "file": "blogs/ainews/ai-weekly-roundup-lawsuit-skydive-gemini-titanium.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ainews/ai-weekly-roundup-cpu-cloud-deal-gpt6-astra-crypto-risks.md",
     "category": "ainews",
     "topic": "Latest AI News",
