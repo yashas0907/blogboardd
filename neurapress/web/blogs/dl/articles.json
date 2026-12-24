@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/diffusion-based-generative-models-for-scientific-simulations-and-inver.md",
+    "category": "dl",
+    "topic": "Diffusion-Based Generative Models for Scientific Simulations and Inverse Design",
+    "subtopics": "Score‑based diffusion for high‑fidelity field generation, Conditioning on physical constraints and boundary conditions, Accelerating inverse design via latent‑space optimization, Benchmarking against GANs and neural operators on turbulence and material microstructure datasets",
+    "title": "Diffusion-Based Generative Models for Scientific Simulations and Inver",
+    "description": "A blog post about Diffusion-Based Generative Models for Scientific Simulations and Inver",
+    "date": "2026-12-24",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/dl/diffusion-based-generative-models-for-scientific-simulations-and-inver.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/neural-operators-with-adaptive-mesh-refinement-for-efficient-multisca.md",
     "category": "dl",
     "topic": "Neural Operators with Adaptive Mesh Refinement for Efficient Multi‑Scale PDE Solvers",
