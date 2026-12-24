@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/retrievalaugmented-generation-and-knowledgeintensive-nlp-with-large-.md",
+    "category": "nlp",
+    "topic": "Retrieval‑Augmented Generation and Knowledge‑Intensive NLP with Large Language Models",
+    "subtopics": "Architectural designs for RAG pipelines, Indexing and retrieval strategies for massive corpora, Fusion techniques and prompting for seamless integration, Evaluation metrics and benchmarks for knowledge‑intensive tasks",
+    "title": "Retrieval‑Augmented Generation and Knowledge‑Intensive NLP with Large ",
+    "description": "A blog post about Retrieval‑Augmented Generation and Knowledge‑Intensive NLP with Large ",
+    "date": "2026-12-25",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/nlp/retrievalaugmented-generation-and-knowledgeintensive-nlp-with-large-.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/parameter-efficient-fine-tuning-and-adaptation-of-large-language-model.md",
     "category": "nlp",
     "topic": "Parameter-Efficient Fine-Tuning and Adaptation of Large Language Models",
