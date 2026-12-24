@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-privacy-confidentiality-and-secure-infere.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Privacy, Confidentiality, and Secure Inference for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for membership inference and attribute‑inference attacks, Differential‑privacy mechanisms with rigorous utility‑privacy trade‑offs for large‑scale models, Bayesian posterior sampling and hierarchical priors for private model updates and federated learning, Formal risk‑benefit analysis of privacy constraints versus model performance, computational overhead, and deployment safety",
+    "title": "Statistical Foundations of Privacy, Confidentiality, and Secure Infere",
+    "description": "A blog post about Statistical Foundations of Privacy, Confidentiality, and Secure Infere",
+    "date": "2026-12-24",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-privacy-confidentiality-and-secure-infere.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-interpretability-and-explainability-for-fou.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Interpretability and Explainability for Foundation Models",
