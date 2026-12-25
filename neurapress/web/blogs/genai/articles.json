@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/genai/generative-ai-for-climateresilient-renewable-energy-systems--smart-g.md",
+    "category": "genai",
+    "topic": "Generative AI for Climate‑Resilient Renewable Energy Systems & Smart Grids",
+    "subtopics": "AI‑generated adaptive design of solar‑farm layouts and wind‑turbine configurations for extreme weather, Synthetic grid‑scale digital twins for multi‑scenario climate impact and outage modeling, Generative optimization of energy storage, demand‑response, and micro‑grid orchestration using IoT sensor data, Real‑time renewable generation forecasting and dynamic grid balancing under climate stress",
+    "title": "Generative AI for Climate‑Resilient Renewable Energy Systems & Smart G",
+    "description": "A blog post about Generative AI for Climate‑Resilient Renewable Energy Systems & Smart G",
+    "date": "2026-12-25",
+    "tags": [
+      "genai"
+    ],
+    "readTime": "9 min",
+    "file": "blogs/genai/generative-ai-for-climateresilient-renewable-energy-systems--smart-g.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/genai/generative-ai-for-climateresilient-agriculture--sustainable-food-pro.md",
     "category": "genai",
     "topic": "Generative AI for Climate‑Resilient Agriculture & Sustainable Food Production",
