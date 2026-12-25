@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
+    "category": "ml",
+    "topic": "Foundation Models for Climate Resilience: Multimodal Modeling for Disaster Prediction and Adaptation",
+    "subtopics": "Self‑supervised pretraining on heterogeneous climate data (satellite imagery, sensor networks, weather forecasts, social‑media reports), Multimodal fusion of spatio‑temporal climate maps, textual incident logs, and sensor streams into unified climate embeddings, Fine‑tuning strategies for extreme‑event forecasting, risk assessment, and resource‑allocation optimization, Benchmarks, evaluation metrics, and privacy‑preserving federated learning across governmental agencies and NGOs",
+    "title": "Foundation Models for Climate Resilience: Multimodal Modeling for Disa",
+    "description": "A blog post about Foundation Models for Climate Resilience: Multimodal Modeling for Disa",
+    "date": "2026-12-26",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-healthcare-multimodal-modeling-for-personalized.md",
     "category": "ml",
     "topic": "Foundation Models for Healthcare: Multimodal Modeling for Personalized Medicine",
@@ -42,21 +57,6 @@
     ],
     "readTime": "7 min",
     "file": "blogs/ml/foundation-models-for-sustainable-energy-multimodal-modeling-for-smar.md",
-    "coverImage": ""
-  },
-  {
-    "id": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
-    "category": "ml",
-    "topic": "Foundation Models for Climate Resilience: Multimodal Modeling for Disaster Prediction and Response",
-    "subtopics": "Self‑supervised pretraining on heterogeneous climate data (satellite imagery, sensor networks, weather radar, social media feeds), Multimodal fusion of spatio‑temporal climate grids, textual incident reports, and IoT sensor streams into unified risk embeddings, Fine‑tuning strategies for extreme weather forecasting, flood and wildfire risk assessment, and emergency resource allocation, Benchmarks, evaluation metrics, and deployment considerations for edge‑enabled early‑warning systems and privacy‑preserving federated learning across regional agencies",
-    "title": "Foundation Models for Climate Resilience: Multimodal Modeling for Disa",
-    "description": "A blog post about Foundation Models for Climate Resilience: Multimodal Modeling for Disa",
-    "date": "2026-12-05",
-    "tags": [
-      "ml"
-    ],
-    "readTime": "7 min",
-    "file": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
     "coverImage": ""
   },
   {
