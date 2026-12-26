@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/explainability-interpretability-and-trustworthiness-in-large-languag.md",
+    "category": "nlp",
+    "topic": "Explainability, Interpretability, and Trustworthiness in Large Language Models",
+    "subtopics": "Post-hoc explanation techniques for transformer outputs, Intrinsic interpretability via attention and attribution analysis, Building user‑centric trust dashboards for LLM deployments, Mitigating hidden biases through transparent model introspection",
+    "title": "Explainability, Interpretability, and Trustworthiness in Large Languag",
+    "description": "A blog post about Explainability, Interpretability, and Trustworthiness in Large Languag",
+    "date": "2026-12-26",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/nlp/explainability-interpretability-and-trustworthiness-in-large-languag.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/retrievalaugmented-generation-and-knowledgeintensive-nlp-with-large-.md",
     "category": "nlp",
     "topic": "Retrieval‑Augmented Generation and Knowledge‑Intensive NLP with Large Language Models",

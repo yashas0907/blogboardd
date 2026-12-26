@@ -22,6 +22,14 @@
   <category>statistics</category>
 </item>
 <item>
+  <title>Explainability, Interpretability, and Trustworthiness in Large Languag</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/nlp-explainability-interpretability-and-trustworthiness-in-large-languag.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-explainability-interpretability-and-trustworthiness-in-large-languag.html</guid>
+  <pubDate>2026-12-26</pubDate>
+  <description>A blog post about Explainability, Interpretability, and Trustworthiness in Large Languag</description>
+  <category>nlp</category>
+</item>
+<item>
   <title>Retrieval‑Augmented Generation and Knowledge‑Intensive NLP with Large </title>
   <link>https://yashas0907.github.io/blogboardd/articles/nlp-retrievalaugmented-generation-and-knowledgeintensive-nlp-with-large-.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/nlp-retrievalaugmented-generation-and-knowledgeintensive-nlp-with-large-.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-11-23</pubDate>
   <description>A blog post about Neurosymbolic Deep Learning: Merging Neural Networks with Symbolic Rea</description>
   <category>dl</category>
-</item>
-<item>
-  <title>Continual Learning &amp; Lifelong Adaptation in Large Language Models</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/nlp-continual-learning--lifelong-adaptation-in-large-language-models.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-continual-learning--lifelong-adaptation-in-large-language-models.html</guid>
-  <pubDate>2026-11-23</pubDate>
-  <description>A blog post about Continual Learning &amp; Lifelong Adaptation in Large Language Models</description>
-  <category>nlp</category>
 </item>
 </channel>
 </rss>
