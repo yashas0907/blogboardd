@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Robustness and Adversarial Defense for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for detecting adversarial perturbations and distribution shifts, Bayesian and conformal methods for uncertainty‑aware robustness guarantees, Efficient estimation of certified radii and provable defense bounds with confidence intervals, Formal risk‑benefit analysis of robustness constraints versus model utility, computational overhead, and deployment safety",
+    "title": "Statistical Foundations of Robustness and Adversarial Defense for Foun",
+    "description": "A blog post about Statistical Foundations of Robustness and Adversarial Defense for Foun",
+    "date": "2026-12-26",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-privacy-confidentiality-and-secure-infere.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Privacy, Confidentiality, and Secure Inference for Foundation Models",
@@ -102,21 +117,6 @@
     ],
     "readTime": "6 min",
     "file": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-mitigation-fo.md",
-    "coverImage": ""
-  },
-  {
-    "id": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
-    "category": "statistics",
-    "topic": "Statistical Foundations of Robustness and Adversarial Defense for Foundation Models",
-    "subtopics": "Hypothesis‑testing frameworks for detecting adversarial vulnerabilities, Distributional‑robust optimization with Wasserstein ambiguity sets and finite‑sample guarantees, Bootstrap and Bayesian posterior methods for confidence intervals on robustness metrics, Formal risk‑benefit analysis of robustness versus utility and computational cost",
-    "title": "Statistical Foundations of Robustness and Adversarial Defense for Foun",
-    "description": "A blog post about Statistical Foundations of Robustness and Adversarial Defense for Foun",
-    "date": "2026-11-28",
-    "tags": [
-      "statistics"
-    ],
-    "readTime": "6 min",
-    "file": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
     "coverImage": ""
   },
   {
