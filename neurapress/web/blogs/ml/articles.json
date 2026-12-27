@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-smart-cities-multimodal-modeling-for-urban-mobi.md",
+    "category": "ml",
+    "topic": "Foundation Models for Smart Cities: Multimodal Modeling for Urban Mobility and Infrastructure Management",
+    "subtopics": "Self‑supervised pretraining on heterogeneous urban data (traffic cameras, IoT sensors, transit schedules, social‑media feeds), Multimodal fusion of spatio‑temporal traffic flows, citizen reports, and environmental sensors into unified city embeddings, Fine‑tuning strategies for real‑time traffic prediction, dynamic routing, resource allocation, and anomaly detection, Benchmarks, evaluation metrics, and privacy‑preserving federated learning across municipal agencies",
+    "title": "Foundation Models for Smart Cities: Multimodal Modeling for Urban Mobi",
+    "description": "A blog post about Foundation Models for Smart Cities: Multimodal Modeling for Urban Mobi",
+    "date": "2026-12-27",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "8 min",
+    "file": "blogs/ml/foundation-models-for-smart-cities-multimodal-modeling-for-urban-mobi.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-climate-resilience-multimodal-modeling-for-disa.md",
     "category": "ml",
     "topic": "Foundation Models for Climate Resilience: Multimodal Modeling for Disaster Prediction and Adaptation",
