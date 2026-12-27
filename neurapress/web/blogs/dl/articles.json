@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/graph-neural-operators-for-meshfree-pde-solving-on-irregular-geometri.md",
+    "category": "dl",
+    "topic": "Graph Neural Operators for Mesh‑Free PDE Solving on Irregular Geometries",
+    "subtopics": "Graph‑based operator architectures for unstructured point clouds, Incorporating physical priors via equivariant message passing, Scalable training with hierarchical graph coarsening, Benchmarking on complex domains such as porous media, biomechanics, and aerospace structures",
+    "title": "Graph Neural Operators for Mesh‑Free PDE Solving on Irregular Geometri",
+    "description": "A blog post about Graph Neural Operators for Mesh‑Free PDE Solving on Irregular Geometri",
+    "date": "2026-12-28",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/dl/graph-neural-operators-for-meshfree-pde-solving-on-irregular-geometri.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/diffusion-based-generative-models-for-scientific-simulations-and-inver.md",
     "category": "dl",
     "topic": "Diffusion-Based Generative Models for Scientific Simulations and Inverse Design",
