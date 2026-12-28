@@ -14,6 +14,14 @@
   <category>dl</category>
 </item>
 <item>
+  <title>Robustness, Safety, and Alignment in Large Language Models</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/nlp-robustness-safety-and-alignment-in-large-language-models.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-robustness-safety-and-alignment-in-large-language-models.html</guid>
+  <pubDate>2026-12-28</pubDate>
+  <description>A blog post about Robustness, Safety, and Alignment in Large Language Models</description>
+  <category>nlp</category>
+</item>
+<item>
   <title>Foundation Models for Smart Cities: Multimodal Modeling for Urban Mobi</title>
   <link>https://yashas0907.github.io/blogboardd/articles/ml-foundation-models-for-smart-cities-multimodal-modeling-for-urban-mobi.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/ml-foundation-models-for-smart-cities-multimodal-modeling-for-urban-mobi.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-11-27</pubDate>
   <description>Explore how generative AI transforms vehicle design, routing, traffic simulation, and real‑time control for zero‑emission, smart mobility.</description>
   <category>genai</category>
-</item>
-<item>
-  <title>Diffusion Models for 3D Content Creation and Simulation</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/dl-diffusion-models-for-3d-content-creation-and-simulation.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/dl-diffusion-models-for-3d-content-creation-and-simulation.html</guid>
-  <pubDate>2026-11-26</pubDate>
-  <description>A blog post about Diffusion Models for 3D Content Creation and Simulation</description>
-  <category>dl</category>
 </item>
 </channel>
 </rss>
