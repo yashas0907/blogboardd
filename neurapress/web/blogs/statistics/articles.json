@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-ethical-ai-fo.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Fairness, Bias Detection, and Ethical AI for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for detecting disparate impact and group‑wise performance gaps, Bayesian and causal inference methods for quantifying and mitigating bias, Efficient estimation of fairness metrics (e.g., equalized odds, demographic parity) with principled confidence intervals, Formal risk‑benefit analysis of fairness constraints versus model utility, computational overhead, and deployment safety",
+    "title": "Statistical Foundations of Fairness, Bias Detection, and Ethical AI fo",
+    "description": "A blog post about Statistical Foundations of Fairness, Bias Detection, and Ethical AI fo",
+    "date": "2026-12-30",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-ethical-ai-fo.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-robustness-and-adversarial-defense-for-foun.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Robustness and Adversarial Defense for Foundation Models",
