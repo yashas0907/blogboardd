@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/ml/foundation-models-for-sustainable-agriculture-multimodal-modeling-for.md",
+    "category": "ml",
+    "topic": "Foundation Models for Sustainable Agriculture: Multimodal Modeling for Precision Farming",
+    "subtopics": "Self‑supervised pretraining on heterogeneous agricultural data (satellite & drone imagery, soil & climate sensors, market & weather forecasts), Multimodal fusion of crop health visuals, temporal sensor streams, and farmer textual reports into unified field embeddings, Fine‑tuning strategies for yield forecasting, pest & disease detection, irrigation and fertilizer optimization, Benchmarks, evaluation metrics, and privacy‑preserving federated learning across farms and agritech platforms",
+    "title": "Foundation Models for Sustainable Agriculture: Multimodal Modeling for",
+    "description": "A blog post about Foundation Models for Sustainable Agriculture: Multimodal Modeling for",
+    "date": "2026-12-29",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "7 min",
+    "file": "blogs/ml/foundation-models-for-sustainable-agriculture-multimodal-modeling-for.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/ml/foundation-models-for-smart-cities-multimodal-modeling-for-urban-mobi.md",
     "category": "ml",
     "topic": "Foundation Models for Smart Cities: Multimodal Modeling for Urban Mobility and Infrastructure Management",
@@ -102,21 +117,6 @@
     ],
     "readTime": "7 min",
     "file": "blogs/ml/foundation-models-for-healthcare-multimodal-modeling-for-precision-me.md",
-    "coverImage": ""
-  },
-  {
-    "id": "blogs/ml/foundation-models-for-sustainable-agriculture-multimodal-modeling-for.md",
-    "category": "ml",
-    "topic": "Foundation Models for Sustainable Agriculture: Multimodal Modeling for Food Security",
-    "subtopics": "Self‑supervised pretraining on heterogeneous agricultural data (satellite imagery, drone video, soil sensor networks, weather forecasts, crop genomics), Multimodal fusion of geospatial grids, textual agronomy reports, and high‑resolution plant phenotyping images for unified farm embeddings, Fine‑tuning strategies for yield prediction, disease and pest detection, and precision resource (water, fertilizer, pesticide) recommendation, Benchmarks, evaluation metrics, and deployment considerations for edge‑enabled farm equipment, cloud‑native agri‑AI platforms, and privacy‑preserving federated learning across cooperative farms",
-    "title": "Foundation Models for Sustainable Agriculture: Multimodal Modeling for",
-    "description": "A blog post about Foundation Models for Sustainable Agriculture: Multimodal Modeling for",
-    "date": "2026-11-21",
-    "tags": [
-      "ml"
-    ],
-    "readTime": "8 min",
-    "file": "blogs/ml/foundation-models-for-sustainable-agriculture-multimodal-modeling-for.md",
     "coverImage": ""
   },
   {
