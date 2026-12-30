@@ -14,6 +14,14 @@
   <category>statistics</category>
 </item>
 <item>
+  <title>Foundation Models for Medical Imaging Vision: Scaling Vision Transform</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/cv-foundation-models-for-medical-imaging-vision-scaling-vision-transform.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/cv-foundation-models-for-medical-imaging-vision-scaling-vision-transform.html</guid>
+  <pubDate>2026-12-30</pubDate>
+  <description>A blog post about Foundation Models for Medical Imaging Vision: Scaling Vision Transform</description>
+  <category>cv</category>
+</item>
+<item>
   <title>Foundation Models for Sustainable Agriculture: Multimodal Modeling for</title>
   <link>https://yashas0907.github.io/blogboardd/articles/ml-foundation-models-for-sustainable-agriculture-multimodal-modeling-for.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/ml-foundation-models-for-sustainable-agriculture-multimodal-modeling-for.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-11-30</pubDate>
   <description>A blog post about Physics‑Informed Neural Networks (PINNs) for Scientific Modeling</description>
   <category>dl</category>
-</item>
-<item>
-  <title>Multimodal LLMs: Vision, Audio &amp; Text Integration Guide</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/nlp-multimodal-llms-vision-audio-text.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-multimodal-llms-vision-audio-text.html</guid>
-  <pubDate>2026-11-30</pubDate>
-  <description>Learn how to build multimodal large language models that fuse vision, audio, and text with cross‑modal learning, prompting, efficient training, and evaluation.</description>
-  <category>nlp</category>
 </item>
 </channel>
 </rss>
