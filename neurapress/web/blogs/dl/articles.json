@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/dl/bayesian-neural-operators-for-uncertainty-quantification-in-scientific.md",
+    "category": "dl",
+    "topic": "Bayesian Neural Operators for Uncertainty Quantification in Scientific Machine Learning",
+    "subtopics": "Probabilistic neural operator frameworks (deep ensembles, variational inference, GP‑based operators), Scalable Bayesian inference for high‑dimensional PDEs, Calibration and propagation of predictive uncertainties, Risk‑aware design and inverse problems using uncertainty‑aware operators",
+    "title": "Bayesian Neural Operators for Uncertainty Quantification in Scientific",
+    "description": "A blog post about Bayesian Neural Operators for Uncertainty Quantification in Scientific",
+    "date": "2026-12-31",
+    "tags": [
+      "dl"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/dl/bayesian-neural-operators-for-uncertainty-quantification-in-scientific.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/dl/graph-neural-operators-for-meshfree-pde-solving-on-irregular-geometri.md",
     "category": "dl",
     "topic": "Graph Neural Operators for Mesh‑Free PDE Solving on Irregular Geometries",
