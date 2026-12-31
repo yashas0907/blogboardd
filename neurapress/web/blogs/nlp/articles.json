@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/nlp/efficient-llm-fine-tuning-peft.md",
+    "category": "nlp",
+    "topic": "Efficient Fine‑Tuning and Parameter‑Efficient Adaptation of Large Language Models",
+    "subtopics": "Low‑rank adaptation (LoRA) and adapter modules, Knowledge distillation for compact LLMs, Domain‑specific fine‑tuning with limited data, Balancing computational efficiency and performance trade‑offs",
+    "title": "Efficient Fine‑Tuning & PEFT for Large Language Models",
+    "description": "Learn practical, research‑backed methods to adapt massive LLMs efficiently using LoRA, adapters, knowledge distillation, and data‑sparse fine‑tuning.",
+    "date": "2027-01-01",
+    "tags": [
+      "nlp"
+    ],
+    "readTime": "9 min",
+    "file": "blogs/nlp/efficient-llm-fine-tuning-peft.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/nlp/robustness-safety-and-alignment-in-large-language-models.md",
     "category": "nlp",
     "topic": "Robustness, Safety, and Alignment in Large Language Models",
