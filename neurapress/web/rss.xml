@@ -14,6 +14,14 @@
   <category>nlp</category>
 </item>
 <item>
+  <title>Generative AI for Climate‑Resilient Water Resources Management &amp; Flood</title>
+  <link>https://yashas0907.github.io/blogboardd/articles/genai-generative-ai-for-climateresilient-water-resources-management--flood.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/genai-generative-ai-for-climateresilient-water-resources-management--flood.html</guid>
+  <pubDate>2027-01-01</pubDate>
+  <description>A blog post about Generative AI for Climate‑Resilient Water Resources Management &amp; Flood</description>
+  <category>genai</category>
+</item>
+<item>
   <title>Bayesian Neural Operators for Uncertainty Quantification in Scientific</title>
   <link>https://yashas0907.github.io/blogboardd/articles/dl-bayesian-neural-operators-for-uncertainty-quantification-in-scientific.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/dl-bayesian-neural-operators-for-uncertainty-quantification-in-scientific.html</guid>
@@ -396,14 +404,6 @@
   <pubDate>2026-12-03</pubDate>
   <description>Explore how large multimodal foundation models are reshaping research across science, from scaling laws to data pipelines and ethical challenges.</description>
   <category>dl</category>
-</item>
-<item>
-  <title>LLM Alignment &amp; Safety: Practical Guide to Reduce Hallucinations</title>
-  <link>https://yashas0907.github.io/blogboardd/articles/nlp-llm-alignment-safety-hallucination-mitigation.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/nlp-llm-alignment-safety-hallucination-mitigation.html</guid>
-  <pubDate>2026-12-02</pubDate>
-  <description>Step‑by‑step tutorial on detecting hallucinations, auditing bias, applying RLHF, and evaluating safety for LLMs.</description>
-  <category>nlp</category>
 </item>
 </channel>
 </rss>
