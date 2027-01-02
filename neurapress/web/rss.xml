@@ -14,6 +14,14 @@
   <category>ml</category>
 </item>
 <item>
+  <title>Statistical Foundations of Calibration and Uncertainty Quantification </title>
+  <link>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-calibration-and-uncertainty-quantification-.html</link>
+  <guid>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-calibration-and-uncertainty-quantification-.html</guid>
+  <pubDate>2027-01-02</pubDate>
+  <description>A blog post about Statistical Foundations of Calibration and Uncertainty Quantification </description>
+  <category>statistics</category>
+</item>
+<item>
   <title>Efficient Fine‑Tuning &amp; PEFT for Large Language Models</title>
   <link>https://yashas0907.github.io/blogboardd/articles/nlp-efficient-llm-fine-tuning-peft.html</link>
   <guid>https://yashas0907.github.io/blogboardd/articles/nlp-efficient-llm-fine-tuning-peft.html</guid>
@@ -324,14 +332,6 @@
   <pubDate>2026-12-13</pubDate>
   <description>Explore how generative AI transforms climate‑resilient urban planning—from adaptive building designs and synthetic flood modeling to real‑time IoT control and green‑infrastructure optimization.</description>
   <category>genai</category>
-</item>
-<item>
-  <title>Statistical Foundations of Calibration and Uncertainty Quantification </title>
-  <link>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-calibration-and-uncertainty-quantification-.html</link>
-  <guid>https://yashas0907.github.io/blogboardd/articles/statistics-statistical-foundations-of-calibration-and-uncertainty-quantification-.html</guid>
-  <pubDate>2026-12-12</pubDate>
-  <description>A blog post about Statistical Foundations of Calibration and Uncertainty Quantification </description>
-  <category>statistics</category>
 </item>
 <item>
   <title>Neuro‑Symbolic Language Models: Merging Logic with LLMs</title>

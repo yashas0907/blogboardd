@@ -1,5 +1,20 @@
 [
   {
+    "id": "blogs/statistics/statistical-foundations-of-calibration-and-uncertainty-quantification-.md",
+    "category": "statistics",
+    "topic": "Statistical Foundations of Calibration and Uncertainty Quantification for Foundation Models",
+    "subtopics": "Hypothesis‑testing frameworks for detecting mis‑calibration and over‑confidence, Bayesian and conformal prediction methods for reliable uncertainty intervals, Efficient estimation of calibration metrics (e.g., Expected Calibration Error, Brier score) with confidence bounds, Formal risk‑benefit analysis of calibration constraints versus model utility, computational overhead, and deployment safety",
+    "title": "Statistical Foundations of Calibration and Uncertainty Quantification ",
+    "description": "A blog post about Statistical Foundations of Calibration and Uncertainty Quantification ",
+    "date": "2027-01-02",
+    "tags": [
+      "statistics"
+    ],
+    "readTime": "4 min",
+    "file": "blogs/statistics/statistical-foundations-of-calibration-and-uncertainty-quantification-.md",
+    "coverImage": ""
+  },
+  {
     "id": "blogs/statistics/statistical-foundations-of-fairness-bias-detection-and-ethical-ai-fo.md",
     "category": "statistics",
     "topic": "Statistical Foundations of Fairness, Bias Detection, and Ethical AI for Foundation Models",
@@ -87,21 +102,6 @@
     ],
     "readTime": "7 min",
     "file": "blogs/statistics/statistical-foundations-of-robustness-and-outofdistribution-detectio.md",
-    "coverImage": ""
-  },
-  {
-    "id": "blogs/statistics/statistical-foundations-of-calibration-and-uncertainty-quantification-.md",
-    "category": "statistics",
-    "topic": "Statistical Foundations of Calibration and Uncertainty Quantification for Foundation Models",
-    "subtopics": "Hypothesis‑testing frameworks for detecting mis‑calibration across tasks, Bayesian hierarchical and Gaussian‑process models for calibrated probability estimation, Conformal prediction and distribution‑free confidence sets for token‑level and sequence‑level outputs, Formal risk‑benefit analysis of calibration constraints versus downstream utility, computational overhead, and safety-critical deployment",
-    "title": "Statistical Foundations of Calibration and Uncertainty Quantification ",
-    "description": "A blog post about Statistical Foundations of Calibration and Uncertainty Quantification ",
-    "date": "2026-12-12",
-    "tags": [
-      "statistics"
-    ],
-    "readTime": "7 min",
-    "file": "blogs/statistics/statistical-foundations-of-calibration-and-uncertainty-quantification-.md",
     "coverImage": ""
   },
   {
